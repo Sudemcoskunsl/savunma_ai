@@ -1,2 +1,2 @@
 bugun terminal komutlarini öğreniyorum
-
+bugün git log ve diff öğreniyorum
